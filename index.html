@@ -102,8 +102,10 @@ form .btn{width:100%}
 .pain h2{color:#fff;font-size:34px}
 .pain .intro{font-size:18px;max-width:640px;margin-bottom:30px}
 .pain-grid{display:grid;gap:18px}
-.pain-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:24px}
-.pain-item h3{color:#fff;font-size:21px;margin-bottom:8px}
+.pain-item{background:#fff;color:var(--ink);border-radius:var(--radius);padding:26px 24px;box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.pain-item h3{color:var(--navy);font-size:21px;margin-bottom:8px}
+.pain-icon{width:52px;height:52px;border-radius:14px;background:var(--soft);color:var(--blue);display:grid;place-items:center;margin-bottom:16px}
+.pain-icon svg{width:28px;height:28px}
 
 /* about */
 .about .wrap{display:grid;gap:28px;align-items:center}
@@ -282,14 +284,17 @@ footer a{color:#C9D2E3}
     <p class="intro">Chi arriva da me per il collo di solito mi racconta una di queste tre cose. Se ti ci riconosci, non sei l'unica persona.</p>
     <div class="pain-grid">
       <div class="pain-item">
+        <div class="pain-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/></svg></div>
         <h3>La nuca pesante appena sveglia.</h3>
         <p>Ti alzi con la nuca dolorante e dei punti tesi dietro la testa, e certe notti non trovi la posizione per dormire. Dopo qualche ora al computer arriva anche il mal di testa, e a volte devi fermarti a metà giornata.</p>
       </div>
       <div class="pain-item">
+        <div class="pain-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div>
         <h3>Il sollievo dura pochi giorni.</h3>
         <p>Fisioterapia, massaggi, magari il chiropratico o un altro osteopata. Per qualche giorno va meglio, poi arriva una settimana di lavoro intenso e il collo è di nuovo rigido. L'antinfiammatorio aiuta, ma non lo puoi prendere a vita, e a un certo punto ti chiedi se ha senso spendere altri soldi.</p>
       </div>
       <div class="pain-item">
+        <div class="pain-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></div>
         <h3>Nessuno ti ha spiegato cosa sta succedendo.</h3>
         <p>Hai fatto le lastre e hai sentito il medico, il fisiatra, l'ortopedico. Ti hanno detto che è "la cervicale", o che è stress. Intanto ti resta un pensiero che ogni tanto torna: e se fosse qualcosa di serio?</p>
       </div>
