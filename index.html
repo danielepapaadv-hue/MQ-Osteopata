@@ -93,9 +93,15 @@ form .btn{width:100%}
 .rev .who b{display:block;color:var(--navy)}
 .rev .who span{font-size:14px;color:var(--muted)}
 .rev q{font-style:italic;quotes:"\201C" "\201D"}
-.rev.google{background:var(--soft);align-items:center;justify-content:center;text-align:center}
-.rev.google .big{font-family:"Playfair Display",serif;font-size:46px;color:var(--navy);line-height:1}
-.rev.google .stars{font-size:22px}
+.rev-text{white-space:pre-line;display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+.rev.open .rev-text{display:block;-webkit-line-clamp:unset}
+.rev-more{background:none;border:0;padding:0;font:inherit;font-size:15px;font-weight:700;color:var(--blue);cursor:pointer;align-self:flex-start}
+.rev .who{margin-top:auto}
+.rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+.g-badge{display:inline-flex;align-items:center;gap:14px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+.g-badge .big{font-family:"Playfair Display",serif;font-weight:700;font-size:36px;color:var(--navy);line-height:1}
+.g-badge .stars{font-size:18px}
+.g-badge small{display:block;font-size:14px;color:var(--muted)}
 
 /* pain */
 .pain{background:var(--navy);color:#DCE5F2}
@@ -253,24 +259,42 @@ footer a{color:#C9D2E3}
 <!-- ===== SOCIAL PROOF ===== -->
 <section class="reviews">
   <div class="wrap">
-    <span class="eyebrow">Recensioni</span>
-    <h2>Cosa dicono i pazienti</h2>
+    <div class="rev-head">
+      <div>
+        <span class="eyebrow">Recensioni</span>
+        <h2>Cosa dicono i pazienti</h2>
+      </div>
+      <div class="g-badge">
+        <div class="big">5,0</div>
+        <div><div class="stars">★★★★★</div><small>50 recensioni su Google</small></div>
+      </div>
+    </div>
+    <!-- Recensioni Google copiate testualmente: non modificare il testo -->
     <div class="rev-grid">
       <article class="rev featured">
         <div class="stars">★★★★★</div>
-        <q>Il mio lavoro richiede molte ore seduta, causandomi tensione cervicale costante. Il trattamento personalizzato è stato fondamentale per mantenere il mio ritmo lavorativo senza dolore.</q>
-        <div class="who"><div class="avatar">A</div><div><b>Anna Maria G.</b><span>Manager</span></div></div>
+        <p class="rev-text"><q>Ho scoperto Maria dopo mesi di problemi alla schiena e devo dire che è stata la scelta giusta. Dal primo momento si nota la sua competenza: ascolta davvero quello che dici, fa domande pertinenti e non ti senti solo un numero.
+Le sedute sono efficaci e rilassanti allo stesso tempo. Maria ha un approccio attento e professionale, spiegando bene cosa sta facendo e perché. Dopo le prime sedute ho già notato miglioramenti significativi nei dolori che mi tormentavano.
+Quello che apprezzo davvero è la sua dedizione nel fornire anche consigli su postura e movimento quotidiano, non solo il trattamento in studio. Lo spazio è pulito, accogliente e tranquillo.
+Consiglio vivamente Maria a chiunque cerchi un'osteopata seria, competente e che si prenda veramente cura del paziente. Tornerò sicuramente! 👍</q></p>
+        <button class="rev-more" type="button" aria-expanded="false">Leggi tutta</button>
+        <div class="who"><div class="avatar">S</div><div><b>Simone D.</b><span>Recensione Google</span></div></div>
       </article>
       <article class="rev">
         <div class="stars">★★★★★</div>
-        <q>Come sportivo amatoriale, gli infortuni sono frequenti. Grazie ai trattamenti ricevuti, non solo mi sono ripreso più velocemente, ma ho anche imparato a prevenire futuri infortuni.</q>
-        <div class="who"><div class="avatar">F</div><div><b>Federico S.</b><span>Sportivo amatoriale</span></div></div>
+        <p class="rev-text"><q>Mi sono rivolto alla dottoressa Quirinis e fin dal primo incontro ho percepito una grande professionalità, empatia e attenzione ai dettagli. La sua capacità di ascoltare e comprendere il corpo è davvero straordinaria.
+
+Ogni seduta è stata un passo avanti verso il benessere: le tecniche utilizzate sono delicate ma efficaci, e ho notato miglioramenti già dopo le prime visite. Inoltre, mi ha fornito consigli preziosi su postura, esercizi e abitudini quotidiane per mantenere i risultati nel tempo.
+
+Consiglio vivamente la dottoressa Quirinis a chiunque cerchi un approccio serio, umano e risolutivo. È raro trovare una professionista così preparata e appassionata del proprio lavoro!</q></p>
+        <button class="rev-more" type="button" aria-expanded="false">Leggi tutta</button>
+        <div class="who"><div class="avatar">A</div><div><b>Alessandro S.</b><span>Recensione Google</span></div></div>
       </article>
-      <article class="rev google">
-        <div class="big">5,0</div>
+      <article class="rev">
         <div class="stars">★★★★★</div>
-        <p>50 recensioni su Google<br>per lo studio di Prati</p>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Maria+Quirinis+Osteopata+Via+Vittoria+Colonna+40+Roma" target="_blank" rel="noopener">Leggile tutte</a>
+        <p class="rev-text"><q>La dottoressa l'ho conosciuta per caso anni fa.Mi ero rivolta a lei per un problema posturale miofacciale di mia figlia piccola e da lì non la abbiamo più lasciata.Siamo diventati tutti suoi pazienti sia io che mio marito e mia figlia di 10anni.E' scrupolosa e professionale, disponibile e sempre molto solare il che rende le sedute un momento di riabilitazione ma anche di relax emotivo. La consiglio vivamente.</q></p>
+        <button class="rev-more" type="button" aria-expanded="false">Leggi tutta</button>
+        <div class="who"><div class="avatar">L</div><div><b>Leggere per crescere</b><span>Recensione Google</span></div></div>
       </article>
     </div>
     <!-- WORDPRESS: qui va il widget [trustindex no-registration=google] -->
@@ -458,6 +482,16 @@ footer a{color:#C9D2E3}
   function track(name){ if (typeof gtag === 'function') gtag('event', name); }
   document.querySelectorAll('.js-call').forEach(function(a){ a.addEventListener('click', function(){ track('click_telefono'); }); });
   document.querySelectorAll('.js-wa').forEach(function(a){ a.addEventListener('click', function(){ track('click_whatsapp'); }); });
+  document.querySelectorAll('.rev').forEach(function(r){
+    var t = r.querySelector('.rev-text'), b = r.querySelector('.rev-more');
+    if (!t || !b) return;
+    if (t.scrollHeight <= t.clientHeight + 2) { b.hidden = true; return; }
+    b.addEventListener('click', function(){
+      var open = r.classList.toggle('open');
+      b.textContent = open ? 'Mostra meno' : 'Leggi tutta';
+      b.setAttribute('aria-expanded', open);
+    });
+  });
   document.querySelectorAll('.js-form').forEach(function(f){
     f.addEventListener('submit', function(e){
       e.preventDefault();
