@@ -118,9 +118,7 @@ form .btn{width:100%}
 .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
 .step .n{font-family:"Playfair Display",serif;font-weight:700;font-size:15px;color:#fff;background:var(--blue);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;margin-bottom:12px}
 .step h3{font-size:21px;margin-bottom:12px}
-.step dl{display:grid;gap:10px}
-.step dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
-.step dd{color:var(--ink);font-size:16px}
+.step p{color:var(--ink);font-size:16px}
 
 /* fit */
 .fit-grid{display:grid;gap:18px;margin-top:28px}
@@ -198,12 +196,13 @@ footer a{color:#C9D2E3}
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="pre">Per chi passa le giornate alla scrivania e ha il collo rigido che torna, anche dopo fisioterapia e massaggi:</p>
-      <h1>60 minuti di valutazione osteopatica per capire cosa tiene teso il collo, prima di iniziare qualsiasi trattamento</h1>
-      <p class="sub">Nella prima visita partiamo da quello che hai già provato: lastre, fisioterapia, massaggi, antinfiammatori. Poi valuto collo, spalle e postura e faccio un primo trattamento manuale. Quando esci sai cosa tiene teso il collo e quante sedute servono, più o meno. Se invece il tuo caso è da medico, te lo dico subito.</p>
+      <p class="pre">Per chi passa le giornate al computer:</p>
+      <h1>Ti basta mezz'ora al computer per sentire collo e nuca tirare, e dopo massaggi e fisioterapia il sollievo dura poco?</h1>
+      <p class="sub">Prima di trattare di nuovo il collo, vale la pena capire da dove parte la tensione. Nella prima visita parto dalla tua storia, valuto collo, spalle e postura e faccio un primo trattamento manuale. Alla fine ti dico cosa ho trovato e quante sedute prevedo, più o meno. Se il tuo caso è da medico, te lo dico subito.</p>
       <ul class="obj">
-        <li>E senza che tu debba subire manovre brusche sul collo</li>
-        <li>o impegnarti in un pacchetto di sedute prima di sapere cosa hai.</li>
+        <li>Niente manovre brusche sul collo</li>
+        <li>Nessun pacchetto di sedute da comprare in anticipo</li>
+        <li>Prima visita 70 €: valutazione e primo trattamento</li>
       </ul>
       <div class="hero-ctas">
         <a class="btn btn-primary js-call" href="tel:+393465248637"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama ora</a>
@@ -223,7 +222,7 @@ footer a{color:#C9D2E3}
         <form class="js-form" novalidate>
           <label>Nome<input name="nome" type="text" autocomplete="given-name" required></label>
           <label>Telefono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></label>
-          <label>Quando preferisci essere richiamato?
+          <label>Quando preferisci che ti richiami?
             <select name="fascia" required>
               <option value="">Scegli una fascia</option>
               <option>Mattina (9-13)</option>
@@ -232,7 +231,7 @@ footer a{color:#C9D2E3}
             </select>
           </label>
           <label><span>Cosa senti? <span class="opt">(facoltativo)</span></span><textarea name="note" placeholder="es. collo rigido al mattino, mal di testa a fine giornata"></textarea></label>
-          <label class="check"><input type="checkbox" name="privacy" required>Ho letto l'informativa privacy e acconsento al trattamento dei miei dati, anche relativi alla salute, per essere ricontattato.</label>
+          <label class="check"><input type="checkbox" name="privacy" required>Ho letto l'informativa privacy e acconsento al trattamento dei miei dati, anche relativi alla salute, per il ricontatto e la prenotazione della visita.</label>
           <button class="btn btn-primary" type="submit">Richiedi l'appuntamento</button>
         </form>
         <p class="or" style="margin:14px 0 10px">oppure</p>
@@ -279,20 +278,20 @@ footer a{color:#C9D2E3}
 <!-- ===== DOLORE ===== -->
 <section class="pain">
   <div class="wrap">
-    <h2>Ti capisco.</h2>
-    <p class="intro">Se sei qui, il collo ti fa male da un po' e hai già provato parecchie cose. In studio sento spesso le stesse tre storie.</p>
+    <h2>Tre storie che sento spesso in studio</h2>
+    <p class="intro">Chi arriva da me per il collo di solito mi racconta una di queste tre cose. Se ti ci riconosci, non sei l'unica persona.</p>
     <div class="pain-grid">
       <div class="pain-item">
-        <h3>Hai già speso tanto e il dolore torna.</h3>
-        <p>Fisioterapia, massaggi, magari il chiropratico o un altro osteopata. Per qualche giorno va meglio, poi arriva una settimana di lavoro intenso e il collo è di nuovo rigido. A un certo punto ti chiedi se ha senso spendere altri soldi.</p>
+        <h3>La nuca pesante appena sveglia.</h3>
+        <p>Ti alzi con la nuca dolorante e dei punti tesi dietro la testa, e certe notti non trovi la posizione per dormire. Dopo qualche ora al computer arriva anche il mal di testa, e a volte devi fermarti a metà giornata.</p>
       </div>
       <div class="pain-item">
-        <h3>Nessuno ti ha spiegato da dove parte.</h3>
+        <h3>Il sollievo dura pochi giorni.</h3>
+        <p>Fisioterapia, massaggi, magari il chiropratico o un altro osteopata. Per qualche giorno va meglio, poi arriva una settimana di lavoro intenso e il collo è di nuovo rigido. L'antinfiammatorio aiuta, ma non lo puoi prendere a vita, e a un certo punto ti chiedi se ha senso spendere altri soldi.</p>
+      </div>
+      <div class="pain-item">
+        <h3>Nessuno ti ha spiegato cosa sta succedendo.</h3>
         <p>Hai fatto le lastre e hai sentito il medico, il fisiatra, l'ortopedico. Ti hanno detto che è "la cervicale", o che è stress. Intanto ti resta un pensiero che ogni tanto torna: e se fosse qualcosa di serio?</p>
-      </div>
-      <div class="pain-item">
-        <h3>Ti condiziona le giornate.</h3>
-        <p>Otto ore davanti al computer e a fine giornata hai la testa pesante. Certe mattine ti svegli con il collo bloccato, certe notti fai fatica a dormire. L'antinfiammatorio aiuta, ma non lo puoi prendere a vita.</p>
       </div>
     </div>
   </div>
@@ -309,6 +308,7 @@ footer a{color:#C9D2E3}
       <ul class="creds">
         <li>Laurea in Scienze delle attività motorie e sportive, Università di Roma "Foro Italico" (2015)</li>
         <li>Diploma di Osteopatia, C.E.R.D.O. (2020)</li>
+        <!-- DA CONFERMARE CON LA CLIENTE: aggiungere qui l'iscrizione all'elenco speciale dell'Ordine TSRM PSTRP (Ordine e numero) -->
       </ul>
     </div>
   </div>
@@ -323,38 +323,22 @@ footer a{color:#C9D2E3}
       <li class="step">
         <div class="n">1</div>
         <h3>Mi scrivi o mi chiami</h3>
-        <dl>
-          <dt>Cosa succede</dt><dd>Lasci nome e telefono nel modulo, oppure mi chiami o mi scrivi su WhatsApp. Ti ricontatto per fissare la prima visita nello studio di Prati, in Via Vittoria Colonna 40. Ricevo dal lunedì al venerdì dalle 9 alle 19 e il sabato mattina.</dd>
-          <dt>Perché è importante</dt><dd>Chi ha già girato tra fisioterapisti e specialisti è stanco di attese e passaggi inutili. Per cominciare ti basta un modulo da compilare in pochi secondi.</dd>
-          <dt>Cosa cambia per te</dt><dd>Hai una data in agenda e sai già quanto costa la prima visita, prima ancora di entrare.</dd>
-        </dl>
+        <p>Lasci nome e telefono nel modulo, oppure mi chiami o mi scrivi su WhatsApp. Ti ricontatto per fissare la prima visita nello studio di Via Vittoria Colonna 40. Ricevo dal lunedì al venerdì dalle 9 alle 19 e il sabato mattina.</p>
       </li>
       <li class="step">
         <div class="n">2</div>
         <h3>Ascolto e valutazione</h3>
-        <dl>
-          <dt>Cosa succede</dt><dd>Partiamo da quello che hai già fatto: lastre, terapie, farmaci, quando il dolore peggiora e quando migliora. Poi valuto collo, spalle e postura, anche in relazione alle ore che passi alla scrivania.</dd>
-          <dt>Perché è importante</dt><dd>Molti pazienti arrivano dopo anni in cui nessuno ha spiegato loro da dove parte il problema. Senza questa parte, qualsiasi trattamento resta un tentativo.</dd>
-          <dt>Cosa cambia per te</dt><dd>Ti senti ascoltato e non devi ricominciare la tua storia da zero ogni volta. E se qualcosa mi fa pensare che il tuo caso vada visto da un medico, te lo dico subito.</dd>
-        </dl>
+        <p>Partiamo da quello che hai già fatto: lastre, terapie, farmaci, quando il dolore peggiora e quando migliora. Poi valuto collo, spalle e postura, anche in relazione alle ore che passi alla scrivania. Se qualcosa mi fa pensare che il tuo caso vada visto da un medico, te lo dico subito.</p>
       </li>
       <li class="step">
         <div class="n">3</div>
         <h3>Primo trattamento</h3>
-        <dl>
-          <dt>Cosa succede</dt><dd>Già nella prima visita faccio un trattamento manuale su collo e spalle, con tecniche calibrate su quello che senti. Niente manovre brusche sul collo.</dd>
-          <dt>Perché è importante</dt><dd>Chi ha paura di uscire peggio di come è entrato spesso rimanda per mesi. Sapere come lavoro toglie quel freno.</dd>
-          <dt>Cosa cambia per te</dt><dd>Esci dalla prima visita con un trattamento già fatto, non solo con una valutazione.</dd>
-        </dl>
+        <p>Già nella prima visita faccio un trattamento manuale su collo e spalle, con tecniche scelte in base a quello che senti. Esci con un trattamento già fatto, non solo con una valutazione.</p>
       </li>
       <li class="step">
         <div class="n">4</div>
-        <h3>Piano chiaro prima di continuare</h3>
-        <dl>
-          <dt>Cosa succede</dt><dd>Alla fine ti spiego cosa ho trovato, se secondo me l'osteopatia fa al caso tuo e quante sedute servono, più o meno, con quale frequenza. Non devi comprare nessun pacchetto.</dd>
-          <dt>Perché è importante</dt><dd>Il timore più comune è entrare in un percorso infinito senza sapere quanto si spende. Con un piano spiegato all'inizio questo timore sparisce.</dd>
-          <dt>Cosa cambia per te</dt><dd>Decidi tu se e come andare avanti, con numeri chiari davanti.</dd>
-        </dl>
+        <h3>Un piano chiaro, poi decidi tu</h3>
+        <p>Alla fine ti spiego cosa ho trovato, se secondo me l'osteopatia fa al caso tuo e quante sedute prevedo, più o meno, con quale frequenza. Non devi comprare nessun pacchetto: decidi tu se e come andare avanti.</p>
       </li>
     </ol>
   </div>
@@ -371,8 +355,8 @@ footer a{color:#C9D2E3}
         <ul>
           <li>passi molte ore alla scrivania e a fine giornata hai il collo rigido o la testa pesante</li>
           <li>hai già provato fisioterapia, massaggi o antinfiammatori, e il fastidio dopo un po' torna</li>
-          <li>prima di iniziare un percorso vuoi capire da dove parte il problema e quante sedute ti aspettano</li>
-          <li>vuoi un trattamento manuale calibrato su quello che senti, senza manovre brusche sul collo</li>
+          <li>prima di iniziare un percorso vuoi capire cosa tiene teso il collo e quante sedute ti aspettano</li>
+          <li>vuoi un trattamento manuale calibrato su quello che senti</li>
         </ul>
       </div>
       <div class="fit no">
@@ -380,7 +364,6 @@ footer a{color:#C9D2E3}
         <ul>
           <li>hai febbre, hai avuto da poco un trauma (una caduta, un incidente) o senti perdita di forza o formicolii forti a braccia e mani: in questi casi la prima visita va fatta dal medico</li>
           <li>cerchi qualcuno che ti garantisca la guarigione in un numero fisso di sedute</li>
-          <li>cerchi la seduta al prezzo più basso possibile, a prescindere da chi la fa e da quanto dura</li>
           <li>vuoi solo un massaggio rilassante, senza una valutazione e senza un piano</li>
         </ul>
       </div>
@@ -394,9 +377,11 @@ footer a{color:#C9D2E3}
     <span class="eyebrow">Domande frequenti</span>
     <h2>Le domande che mi fanno più spesso</h2>
     <div class="faq-list">
-      <details><summary>Cos'è l'osteopatia e come funziona?</summary><p>È una professione sanitaria riconosciuta per legge in Italia dal 2018. Lavoro con le mani: valuto come si muovono collo, spalle, schiena e postura e tratto le zone che trovo rigide o in tensione. Rispetto al fisioterapista, la mia valutazione guarda meno alla singola zona dolorante e di più a come lavora il corpo nel suo insieme.</p></details>
+      <details><summary>Cos'è l'osteopatia e come funziona?</summary><p>È una professione sanitaria riconosciuta per legge in Italia dal 2018. Lavoro con le mani: valuto come si muovono collo, spalle, schiena e postura e tratto le zone che trovo rigide o in tensione.</p></details>
+      <details><summary>Meglio l'osteopata o il fisioterapista?</summary><p>Sono due professioni sanitarie distinte e non sono in alternativa: molti pazienti arrivano da me dopo la fisioterapia, oppure le fanno entrambe. Io lavoro solo con le mani e valuto come si muovono collo, spalle, schiena e postura nel loro insieme. Se durante la visita capisco che ti serve un altro professionista, fisioterapista o medico, te lo dico.</p></details>
       <details><summary>Quali problemi può trattare l'osteopatia?</summary><p>Nello studio di Prati vedo soprattutto persone con il collo rigido, la cervicale che si blocca e la tensione su spalle e nuca di chi sta molte ore al computer. Seguo anche mal di schiena, disturbi in gravidanza e sportivi. Se durante la valutazione capisco che il tuo problema non è di mia competenza, te lo dico e ti indirizzo dal medico.</p></details>
       <details><summary>Quante sedute servono?</summary><p>Dipende dal tuo caso, e non mi va di darti un numero prima di averti visto. Per un fastidio recente di solito ne bastano poche, per un problema che si trascina da anni serve più tempo. Alla fine della prima visita ti dico quante sedute prevedo e con che frequenza, così decidi tu se continuare.</p></details>
+      <details><summary>Il dolore tornerà?</summary><p>Non posso prometterti che non torni: dipende da quanto dura il problema, dal lavoro che fai e da quante ore passi alla scrivania. Quello che faccio è capire cosa scatena la tensione e rivalutare a ogni seduta come sta andando, così sai sempre a che punto sei e decidi tu se continuare.</p></details>
       <details><summary>Quanto costa?</summary><p>La prima visita costa 70 € e comprende la valutazione completa e il primo trattamento. Le sedute successive costano 60 €.</p></details>
       <details><summary>Fa male?</summary><p>No, non uso manovre brusche sul collo. Le tecniche le scelgo in base a quello che senti, e se qualcosa ti dà fastidio me lo dici e cambio approccio.</p></details>
       <details><summary>Come mi preparo alla prima visita?</summary><p>Vieni con abiti comodi e porta, se li hai, lastre, risonanze o referti degli ultimi anni. Mi servono per capire cosa hai già fatto e non ripartire da zero.</p></details>
@@ -426,7 +411,7 @@ footer a{color:#C9D2E3}
         <form class="js-form" novalidate>
           <label>Nome<input name="nome" type="text" autocomplete="given-name" required></label>
           <label>Telefono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></label>
-          <label>Quando preferisci essere richiamato?
+          <label>Quando preferisci che ti richiami?
             <select name="fascia" required>
               <option value="">Scegli una fascia</option>
               <option>Mattina (9-13)</option>
@@ -434,7 +419,7 @@ footer a{color:#C9D2E3}
               <option>Tardo pomeriggio (17-19)</option>
             </select>
           </label>
-          <label class="check"><input type="checkbox" name="privacy" required>Ho letto l'informativa privacy e acconsento al trattamento dei miei dati, anche relativi alla salute, per essere ricontattato.</label>
+          <label class="check"><input type="checkbox" name="privacy" required>Ho letto l'informativa privacy e acconsento al trattamento dei miei dati, anche relativi alla salute, per il ricontatto e la prenotazione della visita.</label>
           <button class="btn btn-primary" type="submit">Richiedi l'appuntamento</button>
         </form>
       </div>
@@ -448,7 +433,9 @@ footer a{color:#C9D2E3}
 
 <footer>
   <div class="wrap">
-    <div><b>MQ Osteopatia</b><br>Dott.ssa Maria Quirinis, Osteopata D.O. · Via Vittoria Colonna 40, 00193 Roma</div>
+    <div><b>MQ Osteopatia</b><br>Dott.ssa Maria Quirinis, Osteopata D.O. · Via Vittoria Colonna 40, 00193 Roma
+      <!-- DA CONFERMARE CON LA CLIENTE: P.IVA e iscrizione all'elenco speciale dell'Ordine TSRM PSTRP (Ordine e numero) -->
+    </div>
     <div><a href="#">Privacy policy</a> · <a href="#">Cookie policy</a></div>
   </div>
 </footer>
